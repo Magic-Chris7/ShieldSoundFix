@@ -63,6 +63,7 @@ mvn clean package
 ```text
 ShieldSoundFix/
 ├── .github/
+│   ├── FUNDING.yml            # 赞助链接
 │   └── workflows/
 │       └── build.yml          # GitHub Actions 自动构建
 ├── src/
@@ -90,6 +91,10 @@ ShieldSoundFix/
 ## 更新日志
 
 见 [CHANGELOG.md](CHANGELOG.md)。
+
+## 赞助
+
+如果这个插件对你有帮助，欢迎通过 [爱发电](https://ifdian.net/a/Magic_Chris) 支持作者。
 
 ## 许可证
 
