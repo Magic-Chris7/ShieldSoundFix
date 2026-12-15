@@ -1,0 +1,6 @@
+name: ShieldSoundFix
+version: '${project.version}'
+main: com.example.shieldsound.ShieldSoundPlugin
+api-version: '1.21'
+description: 盾牌格挡时播放格挡音效（仅在真实格挡时播放）
+folia-supported: true
