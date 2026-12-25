@@ -48,13 +48,13 @@
 mvn clean package
 ```
 
-构建产物：`target/ShieldSoundFix-1.0.1.jar`。
+构建产物：`target/ShieldSoundFix-1.0.2.jar`。
 
 版本号统一维护在 `pom.xml` 的 `<version>` 中，`plugin.yml` 里的 `${project.version}` 会在构建时自动替换。
 
 ## 安装
 
-1. 将 `target/ShieldSoundFix-1.0.1.jar` 复制到服务端的 `plugins/` 目录
+1. 将 `target/ShieldSoundFix-1.0.2.jar` 复制到服务端的 `plugins/` 目录
 2. 确保没有残留的同名旧版本 jar
 3. 重启服务端（或使用插件管理器热加载）
 
