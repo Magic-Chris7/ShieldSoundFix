@@ -1,7 +1,10 @@
 package com.example.shieldsound;
 
+import java.util.concurrent.ThreadLocalRandom;
+
 import org.bukkit.Material;
 import org.bukkit.Sound;
+import org.bukkit.SoundCategory;
 import org.bukkit.entity.Entity;
 import org.bukkit.entity.Player;
 import org.bukkit.entity.Projectile;
@@ -42,7 +45,15 @@ public class ShieldSoundListener implements Listener {
             return;
         }
 
-        player.getWorld().playSound(player.getLocation(), Sound.ITEM_SHIELD_BLOCK, 1.0f, 1.0f);
+        // 与原版参数完全一致：音量 1.0、音调 0.8-1.2 随机、声音类别 PLAYERS。
+        // 衰减距离由 item.shield.block 音效本身决定（16 格），无需额外设置。
+        player.getWorld().playSound(
+                player.getLocation(),
+                Sound.ITEM_SHIELD_BLOCK,
+                SoundCategory.PLAYERS,
+                1.0f,
+                0.8f + ThreadLocalRandom.current().nextFloat() * 0.4f
+        );
     }
 
     private static boolean isHoldingShield(Player player) {
